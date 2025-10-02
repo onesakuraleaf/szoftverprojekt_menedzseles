@@ -1,0 +1,2 @@
+# szoftverprojekt_menedzseles
+szoftverprojekt_menedzseles
